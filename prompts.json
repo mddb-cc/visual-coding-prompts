@@ -1,0 +1,424 @@
+[
+  {
+    "slug": "cat-on-fence",
+    "title": "Cat on a fence",
+    "type": "illustration",
+    "version": 1,
+    "added": "2026-12-14",
+    "url": "https://mddb.cc/prompts/cat-on-fence",
+    "license": "CC-BY-4.0",
+    "source": null,
+    "prompt": "Create an SVG animation of a cat walking along a fence. Make it as beautiful as you can: smooth animation, and the visual style and graphics that you consider ideal.\n\nDeliverable (for upload to mddb.cc):\n- The animation itself must be in `cat.svg`, animated with SMIL or CSS inside the SVG (no JavaScript). `index.html` only displays `cat.svg`, scaled to fit the window.\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "unicorn",
+    "title": "Unicorn",
+    "type": "illustration",
+    "version": 1,
+    "added": "2026-12-14",
+    "url": "https://mddb.cc/prompts/unicorn",
+    "license": "CC-BY-4.0",
+    "source": {
+      "name": "\"Sparks of Artificial General Intelligence: Early experiments with GPT-4\" by Bubeck et al. (2023)",
+      "url": "https://arxiv.org/abs/2303.12712",
+      "quoted": true
+    },
+    "prompt": "Draw a unicorn as an SVG.\n\nDeliverable (for upload to mddb.cc):\n- Put the drawing in `unicorn.svg`. `index.html` only displays `unicorn.svg`, centered and scaled to fit the window.\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "spinning-heptagon",
+    "title": "Balls in a spinning heptagon",
+    "type": "simulation",
+    "version": 1,
+    "added": "2026-12-14",
+    "url": "https://mddb.cc/prompts/spinning-heptagon",
+    "license": "CC-BY-4.0",
+    "source": {
+      "name": "KCORES LLM Arena and Electric Azimuth",
+      "url": "https://github.com/KCORES/kcores-llm-arena",
+      "quoted": false
+    },
+    "prompt": "Simulate 20 balls bouncing inside a spinning heptagon, using an HTML canvas and plain JavaScript (no physics library: write your own collision detection and response).\n- The heptagon spins around its center, one full turn every 5 seconds, and is large enough to hold all the balls.\n- All balls start at the center and fall under gravity, with friction and realistic, bouncy collisions against the rotating walls and against each other. No ball may ever escape the heptagon.\n- Every ball has its own color, shows its number from 1 to 20, and visibly spins as it rolls.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "newtons-cradle",
+    "title": "Newton's cradle",
+    "type": "simulation",
+    "version": 1,
+    "added": "2026-12-14",
+    "url": "https://mddb.cc/prompts/newtons-cradle",
+    "license": "CC-BY-4.0",
+    "source": {
+      "name": "Artificial Analysis MicroEvals, p5.js physics collection",
+      "url": "https://artificialanalysis.ai/microevals/p5js-physics-1749722945783",
+      "quoted": false
+    },
+    "prompt": "Create an animation of Newton’s cradle with 5 steel balls. It starts on its own with one ball swinging down; the momentum passes through the row and the ball at the far end swings out, and the motion continues with physically plausible, slowly decaying swings. Make the metal look real, with reflections and shadows, on a good-looking stand. Let the user drag any ball, or several at once, to start a new swing.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "aquarium",
+    "title": "Aquarium",
+    "type": "animation",
+    "version": 1,
+    "added": "2026-12-14",
+    "url": "https://mddb.cc/prompts/aquarium",
+    "license": "CC-BY-4.0",
+    "source": {
+      "name": "Electric Azimuth, Local LLM Visual Benchmark",
+      "url": "https://github.com/electricazimuth/LocalLLM_VisualCodeTest",
+      "quoted": false
+    },
+    "prompt": "Create a living aquarium: fish of several species swimming with natural, varied behavior (schooling, wandering, avoiding each other and the glass), swaying plants, rising bubbles, light rays through the water and a sandy bottom with decorations. A click drops food that the fish notice and chase. It must run smoothly and keep going forever without any input.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "fireworks",
+    "title": "Fireworks show",
+    "type": "animation",
+    "version": 1,
+    "added": "2026-12-14",
+    "url": "https://mddb.cc/prompts/fireworks",
+    "license": "CC-BY-4.0",
+    "source": {
+      "name": "Electric Azimuth, Local LLM Visual Benchmark",
+      "url": "https://github.com/electricazimuth/LocalLLM_VisualCodeTest",
+      "quoted": false
+    },
+    "prompt": "Create an autonomous fireworks show over a city skyline at night. Rockets launch from the ground with trails and burst into varied shell types (peony, willow, ring, crossette, multi-stage), with gravity, drag, fading sparks and glow that lights up the sky and the city. The timing should feel like a real show that builds up to a finale and then starts again. A click launches an extra rocket at that point.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "kandinsky",
+    "title": "In the style of Kandinsky",
+    "type": "animation",
+    "version": 1,
+    "added": "2026-12-14",
+    "url": "https://mddb.cc/prompts/kandinsky",
+    "license": "CC-BY-4.0",
+    "source": {
+      "name": "\"Sparks of Artificial General Intelligence: Early experiments with GPT-4\" by Bubeck et al. (2023)",
+      "url": "https://arxiv.org/abs/2303.12712",
+      "quoted": true
+    },
+    "prompt": "Produce javascript code which generates random images in the style of the painter Kandinsky\n\nDeliverable (for upload to mddb.cc):\n- A new image appears on every page load and on every click.\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "solar-system",
+    "title": "Solar System Explorer",
+    "type": "3d",
+    "version": 1,
+    "added": "2026-12-14",
+    "url": "https://mddb.cc/prompts/solar-system",
+    "license": "MIT AND CC-BY-4.0",
+    "source": {
+      "name": "GPT-5 coding examples by OpenAI",
+      "url": "https://github.com/openai/gpt-5-coding-examples/blob/main/examples/solar-system-explorer.yaml",
+      "quoted": true
+    },
+    "prompt": "Create a single-page app with the following requirements:\n- Name: Solar System Explorer\n- Goal: Visualize planets orbiting the sun.\n- Features: Click planets for info, orbit speed control, and, drag to rotate, zoom in/out.\n- The UI should be dark-themed and interactive.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "julia-shader",
+    "title": "Julia set shader",
+    "type": "shader",
+    "version": 1,
+    "added": "2026-12-14",
+    "url": "https://mddb.cc/prompts/julia-shader",
+    "license": "CC-BY-4.0",
+    "source": {
+      "name": "Artificial Analysis MicroEvals, interactive GLSL shader art",
+      "url": "https://artificialanalysis.ai/microevals/llm-ultimate-challenge-interactive-glsl-shader-art-1756340323607",
+      "quoted": false
+    },
+    "prompt": "Write a WebGL fragment shader that renders an animated Julia set fractal. The constant c travels slowly along a path that reveals many different shapes; the coloring is smooth and beautiful, without banding. The user can zoom toward the cursor with the mouse wheel, pan by dragging and pause with the space bar. Show a small hint with the controls.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "endless-runner",
+    "title": "Endless runner",
+    "type": "game",
+    "version": 1,
+    "added": "2026-12-14",
+    "url": "https://mddb.cc/prompts/endless-runner",
+    "license": "CC-BY-4.0",
+    "source": {
+      "name": "\"Vibe-code a kids game with Gemini and publish with Firebase!\" by Riccardo Carlesso, Google Codelabs",
+      "url": "https://codelabs.developers.google.com/codelabs/gemini-games-firebase",
+      "quoted": true
+    },
+    "prompt": "Make me a captivating endless runner game. Key instructions on the screen. I like pixelated dinosaurs and interesting backgrounds.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "tiny-planet",
+    "title": "Tiny planet",
+    "type": "3d",
+    "version": 1,
+    "added": "2026-12-15",
+    "url": "https://mddb.cc/prompts/tiny-planet",
+    "license": "CC-BY-4.0",
+    "source": null,
+    "prompt": "Build an interactive 3D tiny planet: a small round world with a low-poly town, trees, a lake and snowy mountains, and a little train that runs on a track all the way around it. Clouds drift above the surface, and the sun circles the planet, so it goes through day and night: at night the windows and streetlights come on and a few stars appear. Drag to rotate the planet, scroll to zoom in and out. Make it charming and detailed, like a toy you want to keep turning.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "chain-reaction",
+    "title": "Chain-reaction machine",
+    "type": "animation",
+    "version": 1,
+    "added": "2026-12-15",
+    "url": "https://mddb.cc/prompts/chain-reaction",
+    "license": "CC-BY-4.0",
+    "source": null,
+    "prompt": "Create a looping animation of a whimsical chain-reaction machine that ends by watering a small flower. A marble rolls down ramps, tips a row of dominoes, a lever flips a ball into a cup, a pulley lifts a watering can, and so on: at least eight distinct steps, each one visibly causing the next. When the flower blooms, the machine quietly resets itself and the loop starts again. Clean, readable shapes, believable motion and satisfying timing.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "lighthouse-keeper",
+    "title": "Lighthouse keeper",
+    "type": "game",
+    "version": 1,
+    "added": "2026-12-15",
+    "url": "https://mddb.cc/prompts/lighthouse-keeper",
+    "license": "CC-BY-4.0",
+    "source": null,
+    "prompt": "Make a one-screen arcade game: you are a lighthouse keeper on a stormy night. Ships come toward a rocky coast out of the dark. Aim the lighthouse beam with the mouse or the arrow keys: a ship that stays in the light long enough steers safely into the harbor, and a ship left in the dark too long crashes on the rocks and costs a life. The storm grows over time: more ships, faster waves, fog and flashes of lightning. Show the score and lives, a start screen with the controls, and a game-over screen with a restart.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "robot-night-market",
+    "title": "Robot night market",
+    "type": "illustration",
+    "version": 1,
+    "added": "2026-12-15",
+    "url": "https://mddb.cc/prompts/robot-night-market",
+    "license": "CC-BY-4.0",
+    "source": null,
+    "prompt": "Draw an SVG of a busy night market run by small robots: lantern-lit stalls, a noodle stand with rising steam, a robot haggling over a glowing fish, string lights between the roofs, and a cat watching it all from a rooftop. Give it rich detail, a warm palette against the night sky, and clear depth from the foreground to the background.\n\nDeliverable (for upload to mddb.cc):\n- Put the drawing in `market.svg`. `index.html` only displays `market.svg`, centered and scaled to fit the window.\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "time-travel-agency",
+    "title": "Time travel agency",
+    "type": "web-design",
+    "version": 1,
+    "added": "2026-12-15",
+    "url": "https://mddb.cc/prompts/time-travel-agency",
+    "license": "CC-BY-4.0",
+    "source": null,
+    "prompt": "Design and build the landing page of a fictional travel agency that sells trips through time. It needs a striking hero section; destinations by era, each with a picture you make yourself (SVG, CSS or canvas), a short pitch and a price; how a trip works; safety rules with a sense of humor; reviews from travelers of different centuries; a FAQ; and a booking form that checks its fields but sends nothing. Make it look like the work of a top design studio: strong typography, a consistent visual identity, tasteful motion, and a layout that works just as well on a phone.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "ant-colony",
+    "title": "Ant colony",
+    "type": "simulation",
+    "version": 1,
+    "added": "2026-12-15",
+    "url": "https://mddb.cc/prompts/ant-colony",
+    "license": "CC-BY-4.0",
+    "source": null,
+    "prompt": "Simulate an ant colony in a side view of soil, like an ant farm. Ants leave the nest, dig tunnels and chambers, wander the surface looking for food and carry it back home. Ants that found food lay pheromone trails that other ants follow and that fade over time, so efficient paths appear on their own, without being programmed. A click drops food on the surface. Show the pheromone trails faintly, a counter of ants and stored food, and a control for the speed.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "lava-lamp",
+    "title": "Lava lamp shader",
+    "type": "shader",
+    "version": 1,
+    "added": "2026-12-15",
+    "url": "https://mddb.cc/prompts/lava-lamp",
+    "license": "CC-BY-4.0",
+    "source": null,
+    "prompt": "Write a WebGL fragment shader that renders a lava lamp on a dark desk. Inside the glass, blobs of warm wax slowly rise, merge, split and sink, raymarched as smooth metaballs with soft lighting; the glass glows, and its light spills onto the desk. Moving the mouse from left to right turns the heat up, so the blobs move faster and split more often. Keep it smooth, without banding or flicker.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "ocean-descent",
+    "title": "Dive to the ocean floor",
+    "type": "web-design",
+    "version": 1,
+    "added": "2026-12-15",
+    "url": "https://mddb.cc/prompts/ocean-descent",
+    "license": "CC-BY-4.0",
+    "source": null,
+    "prompt": "Design and build a scroll story about a dive to the deepest point of the ocean. The page starts at the sunlit surface, and scrolling takes the reader down to the bottom of the Mariana Trench: the water darkens, particles drift by, and a gauge keeps up with the depth, pressure and temperature. At the right depths the reader meets what is really found there: animals, submarines, wrecks and records, each drawn by you (SVG, CSS or canvas) with a line or two of text. Below a thousand meters the only light is the reader’s own lamp and the glow of the creatures. Make it feel like a feature in the best digital magazine: confident typography, quiet pacing, motion tied to the scroll, and a layout that works just as well on a phone.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "ceramics-shop",
+    "title": "Ceramics shop",
+    "type": "web-design",
+    "version": 1,
+    "added": "2026-12-15",
+    "url": "https://mddb.cc/prompts/ceramics-shop",
+    "license": "CC-BY-4.0",
+    "source": null,
+    "prompt": "Design and build the online shop of a small ceramics studio. The home page has a hero, the current collection and the story of the workshop. The catalog has at least twelve pieces (cups, bowls, vases, plates) with pictures you make yourself (SVG, CSS, canvas or WebGL), so that each one looks like a different handmade object, and filters by type, glaze and price. A product page shows several views, a choice of glaze that changes the picture, the size and how to care for the piece. The cart slides in from the side, with quantities and a total; the checkout form checks its fields but sends nothing. Moving between these never reloads the page. Keep it warm, calm and tactile: generous white space, elegant type, small touches of motion, and a layout that works just as well on a phone.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "brutalist-platform",
+    "title": "Brutalist developer platform",
+    "type": "web-design",
+    "version": 1,
+    "added": "2026-12-15",
+    "url": "https://mddb.cc/prompts/brutalist-platform",
+    "license": "CC-BY-4.0",
+    "source": {
+      "name": "OpenAI GPT-5 coding examples",
+      "url": "https://github.com/openai/gpt-5-coding-examples/blob/main/examples/brutalist-dev-landing-page.yaml",
+      "quoted": false
+    },
+    "prompt": "Build a landing page for an invented developer platform in a strict brutalist style: black and white only, oversized type, a visible 12-column grid, hard outlines and square corners, and a cursor that shows its grid coordinates. The hero has a blunt headline, one line on what the product does, two buttons and, behind them, a live terminal that types a sample API call and prints the answer. Below it: a wall of invented customer logos in SVG; a switch that inverts the whole page; three code samples with tabs for JavaScript, Python and cURL and a copy button; a pricing table with three plans whose header stays in view, where every button opens a sign-up dialog that sends nothing; and a footer with a site map that can be walked with the keyboard. It must work just as well on a phone.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "watercolor-farm",
+    "title": "Hand-drawn farm",
+    "type": "web-design",
+    "version": 1,
+    "added": "2026-12-15",
+    "url": "https://mddb.cc/prompts/watercolor-farm",
+    "license": "CC-BY-4.0",
+    "source": {
+      "name": "OpenAI GPT-5 coding examples",
+      "url": "https://github.com/openai/gpt-5-coding-examples/blob/main/examples/artisan-csa.yaml",
+      "quoted": false
+    },
+    "prompt": "Build a landing page for a farm that delivers boxes of seasonal vegetables, and make it look painted by hand: paper texture, ink outlines, watercolor washes, warm serif headings and muted earth colors, with every illustration drawn by you in SVG. The hero shows a basket of the season, a short pitch and a field that checks whether the farm delivers to a postcode. Then come four boxes, one per season, whose contents appear on hover or tap; a plan builder (weekly or every two weeks, plus eggs, flowers or bread) that updates the price at once; an illustrated map of the delivery area with pickup points; words from the farmers with line-art portraits; and questions and answers. The illustrations shift gently while the page scrolls, and everything works from the keyboard and on a phone.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "esports-finals",
+    "title": "Esports finals",
+    "type": "web-design",
+    "version": 1,
+    "added": "2026-12-15",
+    "url": "https://mddb.cc/prompts/esports-finals",
+    "license": "CC-BY-4.0",
+    "source": {
+      "name": "OpenAI GPT-5 coding examples",
+      "url": "https://github.com/openai/gpt-5-coding-examples/blob/main/examples/esports-tournament-landing-page.yaml",
+      "quoted": false
+    },
+    "prompt": "Build a landing page for the finals of an esports tournament in an invented game: neon on black, high contrast, loud but readable. The hero has an animated canvas or WebGL backdrop, the title, the dates and three buttons. The centerpiece is an interactive bracket for 16 teams with invented names and logos you draw: hovering a team lights up its path, and a demo mode plays the tournament match by match up to the final. Around it: a schedule in the visitor’s own time zone with filters by day and stage; team cards with the roster, roles and recent form, any two of which can be compared side by side; a mock stream player with a ticker of what is on now and next; the venue; and a FAQ. Respect the reduced-motion setting, and keep the ticket button within reach on a phone.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "subway-map",
+    "title": "Subway map of an invented city",
+    "type": "data-viz",
+    "version": 1,
+    "added": "2026-12-15",
+    "url": "https://mddb.cc/prompts/subway-map",
+    "license": "CC-BY-4.0",
+    "source": null,
+    "prompt": "Design the subway map of a large invented city, in the tradition of the great schematic transit maps. It has at least eight lines and eighty named stations, with interchanges, a loop line, branches, a river, an airport link and fare zones. Lines run only horizontally, vertically or at 45 degrees, with rounded turns; every station name is readable, and no label crosses a line or another label. Make it interactive: hovering a line highlights it and fades the rest, clicking two stations shows the fastest route with its changes and travel time, and small trains run along the lines. Add a legend and a title block, so that the map looks ready to be printed and hung in a station. On a phone it can be panned and zoomed.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "periodic-table",
+    "title": "Periodic table",
+    "type": "data-viz",
+    "version": 1,
+    "added": "2026-12-15",
+    "url": "https://mddb.cc/prompts/periodic-table",
+    "license": "CC-BY-4.0",
+    "source": null,
+    "prompt": "Build an interactive periodic table of all 118 elements, laid out correctly, with the lanthanides and actinides in rows of their own. Every cell shows the atomic number, symbol, name and atomic mass. The reader chooses what the color means: the category, the state of matter at a temperature set with a slider, the electronegativity, the density or the year of discovery, each with its own legend. Clicking an element opens a panel with its key facts, what it is used for and an animated diagram of its electron shells. The data must be accurate: where a value is unknown, say so instead of inventing one. Make it beautiful enough to hang on a wall, and usable on a phone.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "year-of-weather",
+    "title": "A year of weather",
+    "type": "data-viz",
+    "version": 1,
+    "added": "2026-12-15",
+    "url": "https://mddb.cc/prompts/year-of-weather",
+    "license": "CC-BY-4.0",
+    "source": null,
+    "prompt": "Show one year of weather in a city of your choice as an interactive data visualization that looks like a poster. Generate a data set of 365 days that fits what you know about the climate of that city (low, high and average temperature, rain or snow, hours of sunshine, wind), and say on the page that the numbers are illustrative. The centerpiece is a radial chart: the year as a circle, with one mark per day. Around it, two or three smaller charts each answer a question of their own, such as which month is the wettest. Pointing at a day shows its numbers in all the charts at once, and the charts draw themselves in when the page opens. Choose scales, colors and labels like a careful information designer: no rainbow palette, units on every axis, and a short headline over each chart that says what it shows. It must work just as well on a phone.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "runaway-kite",
+    "title": "Cartoon: the runaway kite",
+    "type": "animation",
+    "version": 1,
+    "added": "2026-12-18",
+    "url": "https://mddb.cc/prompts/runaway-kite",
+    "license": "CC-BY-4.0",
+    "source": null,
+    "prompt": "Make an animated cartoon of about one minute from the storyboard below. It is a silent film: no dialogue and no captions apart from the title at the start and \"The End\", so the pictures alone have to tell the story.\n\nThe characters look the same in every shot:\n- Mira, a small girl in a yellow raincoat and red boots.\n- Biscuit, her little brown dog, with one ear up and one ear down.\n- A red diamond kite with a tail of exactly three blue bows.\n\nThe shots, in this order, joined by hard cuts:\n1. Wide, 6 s. A windy green hill under a big sky. Mira runs uphill holding the kite, Biscuit bounding behind her.\n2. Medium, 6 s. She lets go, the wind takes the kite and it climbs. She laughs.\n3. Close-up of her hands, 3 s. The string unwinds from the spool, and its end slips through her fingers.\n4. Close-up of her face, 3 s. Joy turns into alarm.\n5. Wide, 6 s. The kite drifts over the hill with the string trailing. Biscuit races after it and misses.\n6. Low angle, 6 s. The kite snags at the top of a lone tree. Clouds darken and the first drops fall.\n7. Medium, 7 s. Mira jumps and cannot reach. She sits down against the trunk, hugging her knees. Biscuit nudges her, then has an idea.\n8. Tracking shot, 7 s. Biscuit drags a fallen branch, far longer than the dog, across the wet grass, and the camera travels along.\n9. Medium, 8 s. Together they raise the branch and work the kite free. One bow stays behind in the tree.\n10. Close-up, 3 s. The single blue bow flutters on its twig.\n11. Wide, 7 s, the camera slowly pulling back. The rain has stopped and a rainbow is out. The two walk home, the kite flying above them with two bows left, its string tied to the collar of Biscuit. \"The End\".\n\nDirect it like a real film. Every shot has its own framing, so a close-up is really close. The characters act with their bodies and faces, with anticipation and follow-through. The wind moves the grass, the clouds, the raincoat and the tail of the kite. Nobody slides across the ground without walking.\n\nDeliverable (for upload to mddb.cc):\n- The film starts on its own and runs on a clock, not on counted frames, so it lasts the same on any screen. Show it in a 16:10 picture, letterboxed in other shapes, so that no shot is cropped.\n- Under the picture put a thin timeline with a mark at every cut and the number of the current shot: a click on the timeline jumps to that moment, the space bar pauses, and a replay button appears at the end.\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "moon-in-the-net",
+    "title": "Cartoon: the moon in the net",
+    "type": "animation",
+    "version": 1,
+    "added": "2026-12-18",
+    "url": "https://mddb.cc/prompts/moon-in-the-net",
+    "license": "CC-BY-4.0",
+    "source": null,
+    "prompt": "Write, direct and animate a short cartoon of about 90 seconds from this one line: \"One night a fisherman pulls the moon out of the sea in his net.\"\n\nThe characters, the story and the ending are yours. Give it a beginning, a problem that gets worse, a turn and a resolution, and at least one moment the viewer does not see coming. It is a silent film: no dialogue and no captions apart from the title at the start and \"The End\".\n\nPlan it before you animate it:\n- a short description of every character, so that each one looks the same in every shot;\n- a storyboard of at least 10 shots, each with its number, length, shot size (wide, medium, close-up), camera move, what happens in it and how it passes into the next.\n\nThen animate exactly that storyboard. Use the language of film: vary the shot sizes, move the camera when it helps the story, let faces and bodies act, and let the light and color follow the mood of the night.\n\nDeliverable (for upload to mddb.cc):\n- Save the plan as `storyboard.md`. A \"Storyboard\" button on the page shows it shot by shot and highlights the shot on screen; build the text into the page instead of loading the file.\n- The film starts on its own and runs on a clock, not on counted frames, so it lasts the same on any screen. Show it in a 16:10 picture, letterboxed in other shapes, so that no shot is cropped.\n- Under the picture put a thin timeline with a mark at every cut and the number of the current shot: a click on the timeline jumps to that moment, the space bar pauses, and a replay button appears at the end.\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "black-hole",
+    "title": "Black hole shader",
+    "type": "shader",
+    "version": 1,
+    "added": "2026-12-21",
+    "url": "https://mddb.cc/prompts/black-hole",
+    "license": "CC-BY-4.0",
+    "source": null,
+    "prompt": "Write a WebGL fragment shader that renders a black hole with a glowing accretion disk, seen up close. Bend every light ray step by step in the gravity of the hole, so that the lensing is computed rather than painted on: the far side of the disk shows above and below the black shadow, a thin bright ring of light hugs the edge of the shadow, and the stars behind it are pulled into arcs. The disk is hot gas in turbulent spiral streams that orbit faster toward the center, white-hot inside and cooling to orange and deep red at its outer edge; the side moving toward the viewer is brighter and bluer than the side moving away. Everything, the stars included, is drawn by the shader itself, without image files. Use tone mapping and a soft glow, so that the brightest parts shine without clipping to flat white. Drag to orbit the camera and scroll to come closer or move away; left alone, the camera drifts slowly by itself. Show a small hint with the controls. Keep it smooth on an ordinary laptop, without banding, flicker or crawling noise.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "ice-slide-puzzle",
+    "title": "Ice puzzle with a solver",
+    "type": "game",
+    "version": 1,
+    "added": "2026-12-21",
+    "url": "https://mddb.cc/prompts/ice-slide-puzzle",
+    "license": "CC-BY-4.0",
+    "source": null,
+    "prompt": "Make a puzzle game on ice. A penguin stands on a grid, and every move sends it sliding in that direction until it hits a rock or the edge of the grid: it cannot stop halfway. To finish a level, the penguin has to come to rest exactly on the fish. Design twelve levels yourself, from a warm-up of three moves to levels that need about fifteen, and bring in new pieces one at a time: holes that end the attempt, cracked ice that turns into a hole once the penguin has slid over it, and arrow tiles that turn the slide in their direction. Every level must be solvable. Build a solver into the game: a \"Show solution\" button searches for the shortest solution of the current level and plays it move by move, and the level shows the length of that solution next to the number of moves you have made. All twelve levels are open from the start in a level menu. Play with the arrow keys or by swiping, with undo and restart. Make it charming: the penguin waddles, slides and bumps into rocks, and a solved level feels rewarding.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "hex-tactics",
+    "title": "Hex tactics against the computer",
+    "type": "game",
+    "version": 1,
+    "added": "2026-12-21",
+    "url": "https://mddb.cc/prompts/hex-tactics",
+    "license": "CC-BY-4.0",
+    "source": null,
+    "prompt": "Make a turn-based tactics game on a hex map, one player against the computer. Each side has six units of three kinds: knights that hit hard up close, archers that shoot two hexes away but are weak in melee, and scouts that move far but hit lightly. The map has open grass; forest, which slows movement and halves the damage a unit takes; hills, from which archers shoot one hex further; and a river that can be crossed only at bridges. On its turn each unit may move and then attack once. Clicking a unit shows where it can go and whom it can attack, with the expected damage before the attack is confirmed; units walk and strike with short animations. The computer must play like a thinking opponent, not at random: it focuses its fire, keeps its archers behind its knights, uses cover and pulls back badly wounded units. A \"Show AI thinking\" switch marks each move the computer makes and explains it in one short line. A side wins by destroying the other or by holding the castle in the middle of the map for three turns in a row. Add a battle log, a short how-to-play panel and a \"New battle\" button that makes a new random map, mirrored so that it is fair to both sides.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "clockmaker-escape",
+    "title": "Point-and-click: the clockmaker's workshop",
+    "type": "game",
+    "version": 1,
+    "added": "2026-12-21",
+    "url": "https://mddb.cc/prompts/clockmaker-escape",
+    "license": "CC-BY-4.0",
+    "source": null,
+    "prompt": "Write, draw and build a short point-and-click adventure from this one line: \"You wake up locked in the workshop of a clockmaker who has vanished, and every clock in the room shows a different time.\"\n\nThe story, the puzzles and the ending are yours. A first-time player should reach the ending in about ten minutes.\n\nThe game needs:\n- at least three scenes that you draw yourself (SVG, canvas or CSS), linked by doors, hatches or stairs;\n- an inventory: the player picks up items, looks at them, combines two of them into one and uses them on the scene;\n- a chain of at least six puzzles, where solving one gives what the next one needs, and the clocks are part of it;\n- answers that can be worked out from what the scenes and the clockmaker's notes show, never guessed: anything that can be used shows it when the player points at it, so there is no pixel hunting;\n- a voice: a short line whenever the player looks at something, and pieces of the clockmaker's story that, by the end, tell where he went;\n- a hint button that gives a gentle nudge on the first press and the answer to the current puzzle on the third.\n\nDeliverable (for upload to mddb.cc):\n- Save a step-by-step walkthrough from the start to the ending as `walkthrough.md`. A \"Walkthrough\" button on the page shows it; build the text into the page instead of loading the file.\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "wind-tunnel",
+    "title": "Wind tunnel",
+    "type": "simulation",
+    "version": 1,
+    "added": "2026-12-21",
+    "url": "https://mddb.cc/prompts/wind-tunnel",
+    "license": "CC-BY-4.0",
+    "source": null,
+    "prompt": "Build a 2D wind tunnel: air flows from left to right past obstacles, simulated in real time by a fluid solver you write yourself, without a physics library. It starts with a round cylinder in the stream, and at the starting wind speed the wake behind it rolls up into a Kármán vortex street: vortices peel off one side of the cylinder and then the other and drift away downstream. Thin streaks of colored smoke enter from the left edge, so that the flow can be read at a glance. A slider sets the wind speed, and the page shows the Reynolds number it corresponds to: slow air flows smoothly around the shape, faster air sheds vortices. The user can draw obstacles with the mouse or a finger, erase them, and pick ready shapes: the cylinder, a square, the side view of a car and a wing whose angle of attack is set with a second slider. For the wing, arrows show the lift and the drag on it: tilting the wing raises the lift, until at a steep angle the flow tears away from its upper side and the wing stalls. A switch changes the view between smoke, speed, vorticity and pressure, each with a color legend. The simulation must stay stable at every setting, without blow-ups, flicker or air leaking through walls, and run smoothly on an ordinary laptop.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "tearable-cloth",
+    "title": "Tearable cloth in 3D",
+    "type": "simulation",
+    "version": 1,
+    "added": "2026-12-21",
+    "url": "https://mddb.cc/prompts/tearable-cloth",
+    "license": "CC-BY-4.0",
+    "source": null,
+    "prompt": "Simulate a large piece of cloth in 3D and write the physics yourself, without a physics library. It hangs from a rail by its two top corners and a few points between them; gravity pulls it into soft folds, and a gusty wind makes it billow and ripple. The user can grab any point of the cloth and pull it with the mouse or a finger. A cutting mode, or dragging with Shift held, slices the cloth along the path of the pointer, and the cut parts come apart and hang naturally; pulled too hard, the cloth also tears by itself where the strain is highest. Buttons drop a heavy ball onto the cloth, release the pins so that it falls and drapes over the ball and the floor, and bring back the original cloth. A switch chooses the fabric: silk is light and flowing, denim is heavy and stiff, and rubber stretches a lot and springs back, while the other fabrics hardly stretch at all. Light the scene so that the folds read as fabric: soft shading, shadows on the floor, a different color on each side of the cloth, and a camera that orbits with the right mouse button or two fingers. The cloth must never pass through the ball or the floor, jitter or explode, even when yanked hard, and it must run smoothly on an ordinary laptop.\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  },
+  {
+    "slug": "parametric-gearbox",
+    "title": "Parametric planetary gearbox for 3D printing",
+    "type": "3d",
+    "version": 1,
+    "added": "2026-12-21",
+    "url": "https://mddb.cc/prompts/parametric-gearbox",
+    "license": "CC-BY-4.0",
+    "source": null,
+    "prompt": "Build a small CAD tool in the browser for one parametric model: a planetary gearbox that someone is going to 3D print. All the geometry is generated in code from the parameters, and the model rebuilds as soon as any parameter changes.\n\nThe model:\n- a sun gear, three to six planet gears, a ring gear inside a round housing, and a planet carrier that holds the planets on pins and ends in an output shaft;\n- real involute teeth computed from the module and the number of teeth, not triangles or a sine wave; the teeth can be straight, helical or herringbone;\n- the gearbox works: drag the sun gear or press play, and every part turns at its correct speed, with the teeth rolling on each other and never passing through one another.\n\nParameters, in millimeters and degrees, each with its own limits: module, teeth on the sun, teeth on the planets, number of planets, face width, helix angle, backlash between the teeth, housing wall thickness and the bore of the input shaft. Derived values are shown with their formulas and cannot be typed in: teeth on the ring (sun + 2 × planet), outer diameter, gear ratio.\n\nWork the way a real CAD program does:\n- a feature tree for every part (for example: tooth profile, extrude, bore, pin holes, chamfer); a feature can be switched off, and the part rebuilds without it;\n- constraints are checked before every rebuild: if the planets cannot be spaced evenly (sun + ring teeth must divide by the number of planets), if the planets would collide, if teeth would be undercut, or if a wall gets thinner than two 0.4 mm nozzle lines, say why in plain words, keep the last valid model on screen and offer the nearest valid value;\n- undo and redo for every change;\n- dimension labels in the view for the main sizes, a section view that cuts the gearbox in half to show the gaps between parts, an exploded view, and a parts list;\n- printability: the gearbox must fit a 220 × 220 × 250 mm print bed, and every part shows its volume and its weight in PLA (1.24 g/cm³).\n\nExport: a button for each part saves it as a binary STL in millimeters, laid flat for printing. The page may run where downloads are blocked, so an export must also prove itself on the page: show the file size, the number of triangles, the size of the part in millimeters, and a check that the mesh is closed (every edge shared by exactly two triangles).\n\nDeliverable (for upload to mddb.cc):\n- Build the result as a small static website: a folder with `index.html` as the entry point, plus any other files it needs (JS, CSS, SVG, images, fonts, 3D models).\n- Opening `index.html` must show the result filling the browser window. Design for a 16:10 window (1280×800), and keep it working at any size down to 360 px wide.\n- Make it fully self-contained and offline: everything the page loads must be a file inside the folder, referenced by a relative path. No CDNs, no external URLs, no requests to any other site. If you use a library (three.js, p5.js, …), save its file into the folder; the same goes for fonts, or use system fonts.\n- The page will run in a sandboxed frame: do not rely on localStorage, cookies, alerts or pop-ups. Sound is optional and may start only after a click.\n- Allowed file types: html, css, js, mjs, json, svg, png, jpg, jpeg, gif, webp, avif, ico, woff, woff2, ttf, otf, glb, gltf, bin, mp3, ogg, wav, txt, md. At most 300 files, 10 MB in total.\n- Zip the folder so that `index.html` sits at the root of the archive, and name it `result.zip`. If you cannot create files, give me the full contents of every file with its path instead.\n- Work autonomously: do not ask me questions, make your own choices and finish the whole task.\n"
+  }
+]
