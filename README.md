@@ -1,6 +1,6 @@
 # Visual coding prompts for LLMs
 
-34 prompts that show what a language model can build: 3D scenes, games, simulations, shaders, data visualizations, web pages and SVG drawings. Every prompt asks for a page that opens in a browser, so you judge the answer by looking at it.
+37 prompts that show what a language model can build: 3D scenes, games, simulations, shaders, data visualizations, web pages and SVG drawings. Every prompt asks for a page that opens in a browser, so you judge the answer by looking at it.
 
 They are the prompts of [mddb.cc](https://mddb.cc), where you can open what different models made from the same text and compare two of them side by side.
 
@@ -70,6 +70,9 @@ Every prompt ends with the same "Deliverable" part: a page with no outside reque
 
 | Prompt | What it asks for | On mddb.cc |
 |---|---|---|
+| [World map from memory](prompts/data-viz/world-from-memory.md) | Every coastline written from memory, then bent through five map projections. | [page](https://mddb.cc/prompts/world-from-memory) |
+| [Timeline of everything](prompts/data-viz/timeline-of-everything.md) | 13.8 billion years on one line, zooming from the Big Bang down to a single day. | [page](https://mddb.cc/prompts/timeline-of-everything) |
+| [A million taxi rides](prompts/data-viz/million-rides.md) | A year of rides in an invented city: five linked charts that answer every drag of the mouse. | [page](https://mddb.cc/prompts/million-rides) |
 | [Subway map of an invented city](prompts/data-viz/subway-map.md) | A schematic transit map with eight lines, routes and running trains. | [page](https://mddb.cc/prompts/subway-map) |
 | [Periodic table](prompts/data-viz/periodic-table.md) | All 118 elements, colored by category, state, density or year of discovery. | [page](https://mddb.cc/prompts/periodic-table) |
 | [A year of weather](prompts/data-viz/year-of-weather.md) | One city, 365 days: a radial chart and the smaller charts around it. | [page](https://mddb.cc/prompts/year-of-weather) |
